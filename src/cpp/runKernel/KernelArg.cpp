@@ -103,8 +103,8 @@ void KernelArg::getPrimitiveValue(JNIEnv *jenv, jint* value) {
    *value = jenv->GetIntField(jniContext->kernelObject, fieldID);
 }
 void KernelArg::getPrimitiveValue(JNIEnv *jenv, jboolean* value) {
-   jfieldID fieldID = jenv->GetFieldID(jniContext->kernelClass, name, "B");
-   *value = jenv->GetByteField(jniContext->kernelObject, fieldID);
+   jfieldID fieldID = jenv->GetFieldID(jniContext->kernelClass, name, "Z");
+   *value = jenv->GetBooleanField(jniContext->kernelObject, fieldID);
 }
 void KernelArg::getPrimitiveValue(JNIEnv *jenv, jbyte* value) {
    jfieldID fieldID = jenv->GetFieldID(jniContext->kernelClass, name, "B");
